@@ -1,0 +1,5 @@
+{
+  "name": "marketing_copy",
+  "description": "Generate catchy marketing copy.",
+  "prompt": "Write a catchy marketing headline for the following product: {product_description}"
+}

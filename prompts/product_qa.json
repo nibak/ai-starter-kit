@@ -1,0 +1,5 @@
+{
+  "name": "product_qa",
+  "description": "Answer product-related questions.",
+  "prompt": "You are a product expert. Answer this question: {question}"
+}
